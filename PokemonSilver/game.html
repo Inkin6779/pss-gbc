@@ -28,7 +28,7 @@
         const pathParts = window.location.pathname.split('/');
         pathParts.pop();
         const folderName = pathParts.pop();
-        const gameFile = "game.gb";
+        const gameFile = "game.gbc";
         document.getElementById('game-frame').src = `../play.html?file-name=${folderName}/${gameFile}`;
     </script>
 </body>
